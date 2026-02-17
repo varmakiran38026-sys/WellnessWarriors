@@ -1,0 +1,8 @@
+{
+  "name": "ArogyaMitra AI Wellness",
+  "description": "An AI-powered fitness and wellness platform providing personalized workout routines, nutrition plans, and real-time coaching via AROMI, integrated with charity-linked gamification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
